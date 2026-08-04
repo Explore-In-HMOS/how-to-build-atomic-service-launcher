@@ -1,0 +1,19 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#000000" },
+    { "name": "frame_background", "value": "#000000" },
+    { "name": "card_background", "value": "#1C1C1E" },
+    { "name": "card_pressed", "value": "#2C2C2E" },
+    { "name": "text_primary", "value": "#FFFFFF" },
+    { "name": "text_secondary", "value": "#9E9E9E" },
+    { "name": "accent", "value": "#0A59F7" },
+    { "name": "chip_background", "value": "#2C2C2E" },
+    { "name": "chip_selected", "value": "#0A59F7" },
+    { "name": "badge_full", "value": "#7B4DFF" },
+    { "name": "badge_half", "value": "#0A59F7" },
+    { "name": "badge_web", "value": "#00A38A" },
+    { "name": "badge_text", "value": "#FFFFFF" },
+    { "name": "banner_background", "value": "#123B2E" },
+    { "name": "banner_text", "value": "#4CD9A8" }
+  ]
+}
